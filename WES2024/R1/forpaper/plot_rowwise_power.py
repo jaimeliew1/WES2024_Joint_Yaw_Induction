@@ -76,7 +76,7 @@ def make_figure(rotor, panels, ncols, figsize, stem):
     first = next(j for j, key in enumerate(panels) if key != "NoControl")
     ax0 = axes[0,0]
     top = ax0._left_title.get_window_extent().transformed(fig.transFigure.inverted()).y1
-    fig.text(ax0.get_position().x0, top + 0.004, "Set points derived from:", fontsize=10, ha="left", va="bottom", color="0.3")
+    fig.text(ax0.get_position().x0, top + 0.005, "Set points derived from:", fontsize=10, ha="left", va="bottom", color="0.3")
     fig.legend(handles, labels, loc="upper center", ncol=len(labels), frameon=False, fontsize=9)
     fs.save(stem)
     print(f"RMS(model - LES) over rows 1-5, {stem}")

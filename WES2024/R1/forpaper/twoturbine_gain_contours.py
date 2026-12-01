@@ -63,8 +63,8 @@ BASELINE_YAW = 0.0
 
 CONTOUR_KW = dict(vmin=-25, vmax=25, extend="both", levels=np.arange(-25, 25.01, 2.5), cmap="PRGn")
 OPT_KW = dict(s=40, lw=1, edgecolor="w", zorder=5)
-LES_OPT_COLOR = "#A5D6FF"
-LES_OPT_KW = dict(s=30, marker="D", color=LES_OPT_COLOR, lw=0.5, alpha=0.8, zorder=3)
+LES_OPT_COLOR = "#EA74FF"
+LES_OPT_KW = dict(s=30, marker="D", color=LES_OPT_COLOR, lw=0.5, alpha=0.8, zorder=3, edgecolor="w")
 ALPHA_SIGNIFICANCE = 0.05
 
 
